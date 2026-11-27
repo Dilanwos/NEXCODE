@@ -1,0 +1,163 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#080d16">
+  <meta name="description" content="NEXCODE — AI Software Engineering Assistant">
+  <title>NEXCODE — Engineering Intelligence</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/styles.css') }}">
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="sidebar" id="sidebar">
+      <a class="brand" href="#" aria-label="NEXCODE inicio">
+        <span class="brand-mark"><i></i><i></i><i></i></span>
+        <span class="brand-name">NEX<span>CODE</span><small>ENGINEERING INTELLIGENCE</small></span>
+      </a>
+
+      <div class="workspace-label">WORKSPACE</div>
+      <nav class="nav">
+        <a class="nav-item active" href="#overview"><span class="nav-icon">⌂</span> Overview</a>
+        <a class="nav-item" href="#analyzer"><span class="nav-icon">⌘</span> Code analyzer <span class="nav-pill">NEW</span></a>
+        <a class="nav-item muted-link" href="#reports"><span class="nav-icon">▤</span> Reports <span class="soon">Soon</span></a>
+      </nav>
+
+      <div class="sidebar-bottom">
+        <div class="status-card">
+          <span class="status-dot"></span>
+          <div><strong>Local engine</strong><small>Ollama local engine</small></div>
+        </div>
+        <div class="profile">
+          <div class="avatar">NX</div>
+          <div><strong>NEXCODE</strong><small>Personal workspace</small></div>
+          <span class="profile-more">···</span>
+        </div>
+      </div>
+    </aside>
+
+    <main class="main">
+      <header class="topbar">
+        <button class="mobile-menu" id="mobileMenu" aria-label="Abrir menú">☰</button>
+        <div class="breadcrumb">Workspace <span>/</span> <strong>Overview</strong></div>
+        <div class="top-actions">
+          <span class="version">VERSION 1.2.1</span>
+          <button class="icon-button" title="Notificaciones" aria-label="Notificaciones">♧</button>
+          <div class="top-avatar">D</div>
+        </div>
+      </header>
+
+      <section class="content" id="overview">
+        <div class="hero">
+          <div class="hero-copy">
+            <div class="eyebrow"><span class="eyebrow-line"></span> SOFTWARE ENGINEERING ASSISTANT</div>
+            <h1>Build with clarity.<br><span>Engineer with confidence.</span></h1>
+            <p>Analiza código, comprende problemas y construye soluciones con criterio técnico.</p>
+            <a class="primary-button" href="#analyzer">Start code analysis <span>↗</span></a>
+          </div>
+          <div class="hero-visual" aria-hidden="true">
+            <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
+            <div class="core"><span class="core-bracket">&lt;</span><span class="core-slash">/</span><span class="core-bracket">&gt;</span></div>
+            <div class="orbit-node node-one"></div><div class="orbit-node node-two"></div>
+            <div class="visual-caption">NEXCODE CORE <span>01 / 04</span></div>
+          </div>
+        </div>
+
+        <div class="section-heading">
+          <div><div class="eyebrow">YOUR WORKSPACE</div><h2>Engineering tools</h2></div>
+          <span class="section-note">CORE CAPABILITIES</span>
+        </div>
+
+        <div class="tool-grid">
+          <a class="tool-card featured" href="#analyzer">
+            <div class="tool-top"><span class="tool-icon blue">⌘</span><span class="tool-arrow">↗</span></div>
+            <h3>Code analysis</h3><p>Inspecciona fragmentos de código y detecta señales que requieren atención.</p>
+            <div class="tool-footer"><span class="availability"><i></i> Available</span><span>01</span></div>
+          </a>
+          <div class="tool-card">
+            <div class="tool-top"><span class="tool-icon violet">⌕</span><span class="tool-arrow">↗</span></div>
+            <h3>Debugging</h3><p>Prepara el diagnóstico de errores y el análisis de su causa raíz.</p>
+            <div class="tool-footer"><span class="availability planned"><i></i> Planned</span><span>02</span></div>
+          </div>
+          <div class="tool-card">
+            <div class="tool-top"><span class="tool-icon green">◇</span><span class="tool-arrow">↗</span></div>
+            <h3>Security review</h3><p>Un espacio para revisar riesgos y prácticas de seguridad.</p>
+            <div class="tool-footer"><span class="availability planned"><i></i> Planned</span><span>03</span></div>
+          </div>
+          <div class="tool-card">
+            <div class="tool-top"><span class="tool-icon amber">▱</span><span class="tool-arrow">↗</span></div>
+            <h3>Architecture review</h3><p>Evalúa organización, responsabilidades y mantenibilidad.</p>
+            <div class="tool-footer"><span class="availability planned"><i></i> Planned</span><span>04</span></div>
+          </div>
+        </div>
+
+        <section class="analyzer-panel" id="analyzer">
+          <div class="panel-heading">
+            <div><div class="eyebrow">WORKBENCH / 01</div><h2>Code analyzer</h2><p>Ejecuta comprobaciones locales básicas sobre un fragmento de código.</p></div>
+            <span class="local-badge"><i></i> LOCAL PRE-CHECK</span>
+          </div>
+          <div class="editor-toolbar">
+            <div class="file-tab"><span class="file-dot"></span><span id="fileName">untitled.py</span></div>
+            <div class="editor-controls">
+              <label class="select-wrap"><span class="sr-only">Lenguaje</span>
+                <select id="language">
+                  <option value="python">Python</option><option value="javascript">JavaScript</option>
+                  <option value="typescript">TypeScript</option><option value="html">HTML</option>
+                  <option value="css">CSS</option><option value="sql">SQL</option><option value="other">Other</option>
+                </select>
+              </label>
+              <label class="upload-button" for="fileInput">↑ <span>Upload file</span></label>
+              <input id="fileInput" type="file" hidden accept=".py,.js,.ts,.html,.css,.sql,.java,.php,.txt,.json">
+            </div>
+          </div>
+          <div class="editor-wrap">
+            <div class="line-numbers" id="lineNumbers">1</div>
+            <textarea id="codeInput" spellcheck="false" autocapitalize="off" autocomplete="off" placeholder="# Pega aquí tu código para realizar una comprobación local...
+
+def hello():
+    print('Hello, NEXCODE')"></textarea>
+          </div>
+          <div class="editor-footer"><span><i class="tiny-dot"></i> Local workspace</span><span id="codeStats">0 lines&nbsp;&nbsp;·&nbsp;&nbsp;0 characters</span></div>
+          <div class="ai-options">
+            <label class="mode-field">ANALYSIS MODE
+              <select id="analysisMode">
+                <option value="diagnosis">Diagnóstico de error</option>
+                <option value="review" selected>Revisión de código</option>
+                <option value="security">Revisión de seguridad</option>
+                <option value="architecture">Revisión de arquitectura</option>
+              </select>
+            </label>
+            <label class="context-field">ADDITIONAL CONTEXT <span>(optional)</span>
+              <input id="analysisContext" type="text" maxlength="5000" placeholder="Framework, error observado, comportamiento esperado...">
+            </label>
+          </div>
+          <div class="analysis-actions">
+            <div class="privacy-note"><span>◇</span> El pre-check y el análisis IA se ejecutan localmente mediante Ollama.</div>
+            <div class="action-buttons">
+              <button class="secondary-button" id="precheckButton">Run pre-check</button>
+              <button class="primary-button analyze-button" id="analyzeButton">Analyze with local AI <span>→</span></button>
+            </div>
+          </div>
+          <div class="results" id="results" hidden aria-live="polite">
+            <div class="results-head"><div><div class="eyebrow">ANALYSIS OUTPUT</div><h3>Pre-check results</h3></div><span class="result-tag">LOCAL SCAN</span></div>
+            <div class="result-summary" id="resultSummary"></div>
+            <div class="finding-list" id="findingList"></div>
+            <p class="result-disclaimer" id="resultDisclaimer"></p>
+          </div>
+          <div class="ai-results" id="aiResults" hidden aria-live="polite">
+            <div class="results-head"><div><div class="eyebrow">NEXCODE INTELLIGENCE</div><h3>AI engineering report</h3></div><span class="result-tag">OLLAMA LOCAL</span></div>
+            <pre id="aiReport" class="ai-report"></pre>
+            <p class="result-disclaimer" id="aiDisclaimer"></p>
+          </div>
+        </section>
+
+        <footer class="footer"><span>© 2026 NEXCODE</span><span>ENGINEERED FOR CLARITY <b>·</b> V1.2.1</span></footer>
+      </section>
+    </main>
+  </div>
+  <script src="{{ url_for('static', filename='js/app.js') }}"></script>
+</body>
+</html>

@@ -1,0 +1,66 @@
+# ==============================
+# PYTHON
+# ==============================
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# ==============================
+# ENTORNOS VIRTUALES
+# ==============================
+venv/
+env/
+.venv/
+ENV/
+
+# ==============================
+# VARIABLES DE ENTORNO Y SECRETOS
+# ==============================
+.env
+.env.*
+!.env.example
+
+# ==============================
+# FLASK
+# ==============================
+instance/
+.webassets-cache/
+
+# ==============================
+# BASES DE DATOS
+# ==============================
+*.sqlite
+*.sqlite3
+*.db
+
+# ==============================
+# TESTING Y COBERTURA
+# ==============================
+.pytest_cache/
+.coverage
+.coverage.*
+htmlcov/
+
+# ==============================
+# EDITORES E IDE
+# ==============================
+.vscode/
+.idea/
+*.sublime-workspace
+
+# ==============================
+# SISTEMA OPERATIVO
+# ==============================
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ==============================
+# LOGS Y ARCHIVOS TEMPORALES
+# ==============================
+*.log
+*.tmp
+*.bak
+temp/
+tmp/
